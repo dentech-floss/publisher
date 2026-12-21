@@ -33,8 +33,8 @@ github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2 h1:aBangftG7EVZoUb69Os
 github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2/go.mod h1:qwXFYgsP6T7XnJtbKlf1HP8AjxZZyzxMmc+Lq5GjlU4=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
-github.com/dentech-floss/logging v0.6.1 h1:yE2Sn/8w5/kiZG5coWA4TYxuu0/88RQC2F4urj/2bqE=
-github.com/dentech-floss/logging v0.6.1/go.mod h1:AMDgS10TuiZholgmurCsYd+fynYwWZhZtzAflkV/2sQ=
+github.com/dentech-floss/logging v0.6.2 h1:XOUlUDFJBQDxsuF4fNmbRnlNQ8V5zw7qqecBerihH70=
+github.com/dentech-floss/logging v0.6.2/go.mod h1:cnNbNymjnek4EaXqhKuA5y3izMozEpMslfTz7xTn9Wg=
 github.com/dentech-floss/watermill-opentelemetry-go-extra v0.1.3 h1:DSbuAsgjF2byAgJwTmbI9vH22P0vYdbSpRDCH61Oz9k=
 github.com/dentech-floss/watermill-opentelemetry-go-extra v0.1.3/go.mod h1:OPCB4aIR/CEX+xLmXH25yxTdex2IIy+Eo0TpiS/JS3s=
 github.com/envoyproxy/go-control-plane v0.9.0/go.mod h1:YTl/9mNaCwkRvm6d1a2C3ymFceY/DCBVvsKhRF0iEA4=
